@@ -42,7 +42,7 @@ There's nothing to configure beyond that — no environment variables, no functi
 
 ## Known placeholders to fill in before launch
 
-- **Just Eat link** — every "Order" button points at `https://www.just-eat.co.uk/`. Swap for the restaurant's actual Just Eat listing URL wherever it appears in `index.html` (search for `just-eat.co.uk`).
+- **Just Eat link**: every "Order" button points at Lone Star's own listing, `https://www.just-eat.co.uk/restaurants-lone-star-barbeque-ramsgate-ct12/menu`. If the listing address changes, replace it wherever it appears in `index.html` (search for `just-eat.co.uk`).
 - **Social links** — Instagram / Facebook / TikTok icons in the footer point at `#`. Add the real handles when confirmed.
 - **Hero photography** — no pit/fire photography was supplied, so the hero currently uses a platter shot (`img/hero.jpg`). Swap in pit/flame photography if the client shoots some.
 
