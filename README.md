@@ -1,6 +1,6 @@
 # Lone Star Barbeque — website
 
-Static homepage for Lone Star Barbeque (13 Northwood Road, Ramsgate, Kent CT12 6RR). Plain HTML/CSS/JS, no build step, no framework — this repo *is* the deploy output.
+Static homepage for Lone Star Barbeque (15 Northwood Road, Ramsgate, Kent CT12 6RR). Plain HTML/CSS/JS, no build step, no framework — this repo *is* the deploy output.
 
 ## Structure
 
