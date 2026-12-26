@@ -22,7 +22,7 @@ Fixed in this pass: real favicon (was a blank `data:,` placeholder), canonical t
 
 Deliberately not added:
 
-- **`aggregateRating` / review schema** — Google's structured-data guidelines don't allow self-served review markup on your own site unless it's pulling genuine, attributable third-party reviews. The 4.9★ marquee is fine as content; it shouldn't be marked up as machine-readable review schema without a real review-platform integration behind it.
+- **`aggregateRating` / review schema** — Google's structured-data guidelines don't allow self-served review markup on your own site unless it's pulling genuine, attributable third-party reviews. The reviews marquee is fine as content; it shouldn't be marked up as machine-readable review schema without a real review-platform integration behind it.
 - **`openingHoursSpecification`** — the exact opening time was never confirmed (see the "Friday–Sunday, until 9:30pm" caveat), so hours schema was left out rather than guessed. Add it once the opening time is confirmed, it's a genuine local-search ranking factor.
 - **`sameAs` social links** — still pointing at `#` in the footer; add the real Instagram/Facebook/TikTok URLs there and they can go into the schema too.
 
